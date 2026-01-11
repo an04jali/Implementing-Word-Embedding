@@ -1,0 +1,14 @@
+OHE
+--------
+
+one hot coding
+
+Adv                                                    DisAdv
+------------------------------------------------------------------------------------
+Easy to implement with python                  sparse matrix:-overfitting=> can't give accuracy with new data
+                                                ML algorithm -> fixed size i/p
+                                                no sementic meaning getting captured (no info how word is similar) as many zeroes, how owrds are similar to eacher
+                                                out of vocabulary(ouv)
+
+                                                sparse means many 1s and 0s
+
